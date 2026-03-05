@@ -1,0 +1,27 @@
+{
+  "languageCode": "en",
+  "languageName": "English",
+  "startWelcome": "Hi! I am a receipt processing bot.",
+  "startChooseLanguage": "Please choose your interface language:",
+  "languageSet": "Interface language has been updated.",
+  "sendReceiptPhotoInstruction": "Please send a photo of your receipt.",
+  "processingReceipt": "Processing your receipt, please wait a few seconds...",
+  "notPhotoError": "Please send a photo of a receipt.",
+  "serverError": "A technical error occurred while processing the receipt. Please try again later or send another photo.",
+  "unknownError": "An unexpected error occurred.",
+  "tableHeaderCategory": "Category",
+  "tableHeaderItem": "Item",
+  "tableHeaderQuantity": "Quantity",
+  "tableHeaderPrice": "Price",
+  "tableHeaderTotal": "Total",
+  "noItems": "No items were found in the server response.",
+  "categoryGroceries": "Groceries",
+  "categoryHousehold": "Household",
+  "categoryOther": "Other",
+  "itemMilk 1L": "Milk 1L",
+  "itemBread": "Bread",
+  "itemDish Soap": "Dish Soap",
+  "itemChocolate": "Chocolate",
+  "itemWater 1.5L": "Water 1.5L"
+}
+

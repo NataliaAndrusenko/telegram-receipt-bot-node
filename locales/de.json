@@ -1,0 +1,27 @@
+{
+  "languageCode": "de",
+  "languageName": "Deutsch",
+  "startWelcome": "Hallo! Ich bin ein Bot zur Belegverarbeitung.",
+  "startChooseLanguage": "Bitte wählen Sie die Sprache der Benutzeroberfläche:",
+  "languageSet": "Die Sprache der Benutzeroberfläche wurde geändert.",
+  "sendReceiptPhotoInstruction": "Bitte senden Sie ein Foto Ihres Kassenbons.",
+  "processingReceipt": "Ihr Beleg wird verarbeitet, bitte warten Sie ein paar Sekunden...",
+  "notPhotoError": "Bitte senden Sie ein Foto eines Kassenbons.",
+  "serverError": "Bei der Verarbeitung des Belegs ist ein technischer Fehler aufgetreten. Bitte versuchen Sie es später erneut oder senden Sie ein anderes Foto.",
+  "unknownError": "Ein unerwarteter Fehler ist aufgetreten.",
+  "tableHeaderCategory": "Kategorie",
+  "tableHeaderItem": "Artikel",
+  "tableHeaderQuantity": "Menge",
+  "tableHeaderPrice": "Preis",
+  "tableHeaderTotal": "Summe",
+  "noItems": "In der Serverantwort wurden keine Artikel gefunden.",
+  "categoryGroceries": "Lebensmittel",
+  "categoryHousehold": "Haushalt",
+  "categoryOther": "Sonstiges",
+  "itemMilk 1L": "Milch 1L",
+  "itemBread": "Brot",
+  "itemDish Soap": "Spülmittel",
+  "itemChocolate": "Schokolade",
+  "itemWater 1.5L": "Wasser 1,5L"
+}
+

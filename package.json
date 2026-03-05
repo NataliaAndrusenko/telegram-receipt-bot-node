@@ -1,0 +1,30 @@
+{
+  "name": "telegram-receipt-bot",
+  "version": "0.1.0",
+  "description": "Prototype Telegram bot (Node.js) that receives receipt photos, sends them to a local mock server for analysis and returns grouped items as a Markdown table.",
+  "main": "src/bot/index.js",
+  "scripts": {
+  "server": "node src/server/index.js",
+  "bot": "node src/bot/index.js",
+  "dev": "npm-run-all --parallel server bot"
+},
+  "keywords": [
+    "telegram",
+    "bot",
+    "nodejs",
+    "receipts",
+    "prototype"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "*",
+    "express": "*",
+    "telegraf": "*"
+  },
+  "devDependencies": {
+    "nodemon": "*",
+    "npm-run-all": "*"
+  }
+}
+

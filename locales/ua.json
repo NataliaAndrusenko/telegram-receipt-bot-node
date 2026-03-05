@@ -1,0 +1,27 @@
+{
+  "languageCode": "ua",
+  "languageName": "Українська",
+  "startWelcome": "Привіт! Я бот для обробки чеків.",
+  "startChooseLanguage": "Оберіть мову інтерфейсу:",
+  "languageSet": "Мову інтерфейсу змінено.",
+  "sendReceiptPhotoInstruction": "Надішліть, будь ласка, фото свого фіскального чека.",
+  "processingReceipt": "Обробляю ваш чек, зачекайте кілька секунд...",
+  "notPhotoError": "Будь ласка, надішліть фото чека.",
+  "serverError": "Сталася технічна помилка під час обробки чека. Спробуйте пізніше або надішліть інше фото.",
+  "unknownError": "Сталася неочікувана помилка.",
+  "tableHeaderCategory": "Категорія",
+  "tableHeaderItem": "Товар",
+  "tableHeaderQuantity": "Кількість",
+  "tableHeaderPrice": "Ціна",
+  "tableHeaderTotal": "Сума",
+  "noItems": "Не знайдено жодного товару у відповіді сервера.",
+  "categoryGroceries": "Продукти",
+  "categoryHousehold": "Побут",
+  "categoryOther": "Інше",
+  "itemMilk 1L": "Молоко 1л",
+  "itemBread": "Хліб",
+  "itemDish Soap": "Засіб для миття посуду",
+  "itemChocolate": "Шоколад",
+  "itemWater 1.5L": "Вода 1.5л"
+}
+
